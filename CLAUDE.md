@@ -28,13 +28,13 @@ Source: OCI "DAC and DMAP Requirements", April 2026.
 | form.js | Turns the contact form into a pre-filled email (no server) |
 
 Header and footer markup is repeated in every page: change all pages together.
-Navigation: Services · Sectors · About · Contact. The current page link gets `aria-current="page"` (shown struck through, as on the old site).
+Navigation: Home · Services · Sectors · About · Contact. The current page link gets `aria-current="page"` (shown as a grey highlighted pill).
 
 Copy source: `../Content/M4 new website content.pdf`. Keep wording from it; edit for length only.
 
 ## Design
 
-Minimal, like ollama.com: white, one narrow centred column, generous spacing, grey secondary text, system/Inter font. From the old metafouragency.com keep: the M4 logo, square black buttons with a dot, struck-through current nav link, one dark section per page at most. No stock photos, no carousels, no animation beyond hover.
+Minimal, like ollama.com: white, one narrow centred column, generous spacing, grey secondary text, system/Inter font. From the old metafouragency.com keep: the M4 logo, square black buttons with a dot, one dark section per page at most. No stock photos, no carousels, no animation beyond hover.
 
 ## Publication restrictions (must follow)
 
