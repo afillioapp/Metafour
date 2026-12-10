@@ -38,16 +38,16 @@ Minimal, like ollama.com: white, one narrow centred column, generous spacing, gr
 
 ## Publication restrictions (must follow)
 
-1. Do not invent credentials, certifications, clients, case studies, testimonials, partnerships, team members, years in business, statistics or results. Add them only when the owner supplies them.
+1. Do not invent credentials, certifications, clients, case studies, testimonials, partnerships, team members, years in business, statistics or results. Add them only when the owner supplies them. The Team section on about.html holds owner-approved `[bracketed]` placeholders: replace them with real details, never with made-up ones.
 2. Technology names (Microsoft, Oracle, QuickBooks, Zoho, SAP, OpenAI) appear as plain text under "Technology ecosystems", never as logos and never labelled "Partners". Partnerships or referral arrangements would also conflict with OCI's vendor-neutrality rule.
 3. Do not claim to be an OCI-approved, OCI-listed or government-endorsed consultant, and do not use OCI or Government of Ontario logos. Describing plans that follow the DMAP structure is fine.
 4. Address: Toronto, Ontario only. No street address unless supplied; no non-Ontario offices.
-5. Contact: info@metafour.agency (confirm before launch). No phone number unless supplied.
+5. Contact: info@metafouragency.com (confirmed by owner). No phone number unless supplied.
 6. No tracking or analytics scripts without a matching update to privacy.html.
 7. Meet WCAG 2.1 AA: labelled form fields, visible focus, 4.5:1 text contrast, semantic headings.
 
 ## Open items for the owner
 
-- Confirm contact email and whether a booking link (e.g. Calendly) should replace the form.
-- Supply team bios and credentials (OCI values degrees, MBA/CPA, SME digital-adoption experience) to add a Team section.
+- Decide whether a booking link (e.g. Calendly) should replace the form.
+- Fill the Team placeholders on about.html (#team) with real bios and credentials (OCI values degrees, MBA/CPA, SME digital-adoption experience).
 - Choose hosting and point the domain.

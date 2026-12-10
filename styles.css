@@ -112,6 +112,15 @@ section { padding: 96px 0; }
 .toc a { text-decoration: none; display: grid; grid-template-columns: 40px 1fr; }
 .toc a:hover span:last-child { text-decoration: underline; }
 
+/* Team */
+.team { margin-top: 32px; }
+.person { display: grid; grid-template-columns: 96px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid #ddd; }
+.avatar { width: 96px; height: 96px; border-radius: 50%; background: #e5e5e5; display: grid; place-items: center; color: var(--muted); font-size: 14px; }
+.person .role { color: var(--body); margin-top: 2px; }
+.person .creds { color: var(--muted); font-size: 15px; margin-top: 2px; }
+.person p + p:not(.role):not(.creds) { margin-top: 10px; }
+@media (max-width: 480px) { .person { grid-template-columns: 1fr; gap: 16px; } .avatar { width: 72px; height: 72px; } }
+
 /* Tech names */
 .tech { display: flex; flex-wrap: wrap; gap: 12px 40px; font-size: 22px; font-weight: 600; color: #737373; margin-top: 28px; list-style: none; }
 
@@ -159,3 +168,5 @@ form .btn { justify-self: start; }
   .toc { columns: 1; }
   .site-footer { padding: 40px 24px 32px; }
 }
+
+.h3 { font-size: 19px; line-height: 1.35; letter-spacing: 0; }
