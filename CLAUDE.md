@@ -28,7 +28,7 @@ Source: OCI "DAC and DMAP Requirements", April 2026.
 | form.js | Turns the contact form into a pre-filled email (no server) |
 
 Header and footer markup is repeated in every page: change all pages together.
-Navigation: Home · Services · Sectors · About · Contact. The current page link gets `aria-current="page"` (shown as a grey highlighted pill).
+Navigation: Home · Services · Sectors · About · Contact. The current page link gets `aria-current="page"` (other links grey; current link black and bold, no background).
 
 Copy source: `../Content/M4 new website content.pdf`. Keep wording from it; edit for length only.
 
