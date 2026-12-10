@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Meta4</title>
+<meta name="description" content="Book an introductory call with Meta4, a Toronto-based data governance and digital consulting firm.">
+<link rel="canonical" href="https://www.metafouragency.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meta4">
+<meta property="og:title" content="Contact — Meta4">
+<meta property="og:description" content="Tell us what you're trying to improve and book an introductory call.">
+<meta property="og:url" content="https://www.metafouragency.com/contact.html">
+<meta property="og:image" content="https://www.metafouragency.com/icon-512.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="stylesheet" href="styles.css">
+<script src="form.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Meta4 home"><img src="logo.svg" alt="Meta4" width="53" height="40"></a>
+  <nav aria-label="Main">
+    <a href="services.html">Services</a>
+    <a href="sectors.html">Sectors</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1>What are you trying to improve?</h1>
+      <p class="lead">Tell us where you're seeing friction, what decision you need to make, or what initiative you're planning. We'll use an introductory call to understand the situation and discuss where Meta4 can help.</p>
+    </div>
+  </div>
+
+  <div class="wrap" style="padding-bottom:96px">
+    <div class="contact-grid">
+      <form id="contact-form" data-to="info@metafour.agency" action="mailto:info@metafour.agency?subject=Introductory%20call%20request" method="post" enctype="text/plain">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Organization <small>(optional)</small><input name="organization" autocomplete="organization"></label>
+        <label>Topic
+          <select name="topic">
+            <option>Not sure yet</option>
+            <option>Data Management</option>
+            <option>Data Governance</option>
+            <option>Legal E-Discovery</option>
+            <option>Data Quality</option>
+            <option>DMBOK Audit and Assessment</option>
+            <option>AI Readiness Assessment</option>
+            <option>Digital Transformation</option>
+            <option>Digital adoption plan (SME)</option>
+          </select>
+        </label>
+        <label>What would you like to improve?<textarea name="message" rows="6" required></textarea></label>
+        <p class="form-note">We use these details only to respond to your inquiry. See our <a href="privacy.html">privacy notice</a>.</p>
+        <button class="btn" type="submit">Book an introductory call</button>
+        <p id="form-status" class="form-status" role="status"></p>
+      </form>
+
+      <aside class="contact-side" aria-label="Contact details">
+        <div><h2>Email</h2><p><a href="mailto:info@metafour.agency">info@metafour.agency</a></p></div>
+        <div><h2>Location</h2><p>Toronto, Ontario</p></div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="cols">
+    <div class="brand"><img src="logo.svg" alt="" width="37" height="28"><p class="muted">Independent data and digital consulting.<br>Toronto, Ontario</p></div>
+    <nav aria-label="Footer">
+      <a href="services.html">Services</a>
+      <a href="sectors.html">Sectors</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+  <div class="legal"><span>© 2026 Meta4. All rights reserved.</span><a href="mailto:info@metafour.agency">info@metafour.agency</a></div>
+</footer>
+</body>
+</html>

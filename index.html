@@ -3,216 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meta4 — Data governance and AI readiness consulting, Toronto</title>
-<meta name="description" content="Meta4 is an independent, Toronto-based consulting firm helping organizations improve data quality, define data accountability, and plan digital adoption.">
+<title>Meta4 — Data governance, data quality and AI readiness consulting in Toronto</title>
+<meta name="description" content="Meta4 is an independent, Toronto-based consulting firm that helps organizations improve data quality, define who is accountable for data, and plan digital adoption and AI.">
+<link rel="canonical" href="https://www.metafouragency.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meta4">
+<meta property="og:title" content="Meta4 — Govern your data. Get ready for AI.">
+<meta property="og:description" content="Independent, Toronto-based consulting for data management, governance, data quality, AI readiness and digital transformation.">
+<meta property="og:url" content="https://www.metafouragency.com/">
+<meta property="og:image" content="https://www.metafouragency.com/icon-512.png">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<style>
-  :root { --fg:#111; --muted:#737373; --line:#e5e5e5; --soft:#f5f5f5; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  html { scroll-behavior:smooth; }
-  body { font:17px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color:var(--fg); background:#fff; -webkit-font-smoothing:antialiased; }
-  a { color:inherit; }
-  .wrap { max-width:720px; margin:0 auto; padding:0 24px; }
-  .skip { position:absolute; left:-9999px; } .skip:focus { left:16px; top:16px; background:#fff; padding:8px; }
-
-  header { display:flex; align-items:center; justify-content:space-between; padding:24px 40px; }
-  header img { height:44px; display:block; }
-  nav a { text-decoration:none; margin-left:36px; font-size:17px; }
-  nav a:hover, nav a:focus-visible { text-decoration:line-through; }
-
-  section { padding:96px 0; }
-  h1 { font-size:clamp(34px,6vw,52px); line-height:1.1; font-weight:600; letter-spacing:-.02em; margin-bottom:24px; }
-  h2 { font-size:30px; line-height:1.25; font-weight:600; letter-spacing:-.01em; margin-bottom:12px; }
-  h3 { font-size:19px; font-weight:600; margin-bottom:6px; }
-  .eyebrow { color:var(--muted); font-size:15px; margin-bottom:16px; }
-  .lead { font-size:21px; line-height:1.5; margin-bottom:40px; }
-  .intro { color:var(--muted); margin-bottom:48px; }
-  .about h3 { margin-top:32px; }
-
-  .btn { display:inline-flex; align-items:center; gap:18px; background:var(--fg); color:#fff; text-decoration:none; padding:18px 32px; font-size:17px; font-weight:500; border:0; cursor:pointer; font-family:inherit; }
-  .btn::after { content:""; width:6px; height:6px; border-radius:50%; background:currentColor; }
-  .btn:hover { background:#333; }
-
-  .hero { padding:120px 0 96px; }
-  .facts { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:80px; }
-  .facts b { display:block; font-size:22px; font-weight:600; }
-  .facts span { color:var(--muted); font-size:15px; }
-
-  .list > div { padding:28px 0; border-top:1px solid var(--line); }
-  .list p { color:#404040; }
-  .deliv { margin-top:10px; font-size:15px; }
-  .list .deliv { color:var(--muted); }
-  .deliv b { color:var(--fg); font-weight:500; }
-
-  .dark { background:#0f0f0f; color:#fff; }
-  .dark .intro, .dark p { color:#a3a3a3; }
-  .dark ol { padding-left:20px; color:#d4d4d4; margin:8px 0 40px; }
-  .dark li { margin:6px 0; }
-
-  .tech { display:flex; flex-wrap:wrap; gap:16px 40px; font-size:22px; font-weight:600; color:#a3a3a3; margin-top:24px; }
-
-  form { display:grid; gap:16px; margin:32px 0 24px; }
-  label { font-size:15px; font-weight:500; display:grid; gap:6px; }
-  input, textarea { font:inherit; padding:14px; border:1px solid #d4d4d4; background:#fff; width:100%; }
-  input:focus, textarea:focus, a:focus-visible, .btn:focus-visible { outline:2px solid var(--fg); outline-offset:2px; }
-  form .btn { justify-self:start; }
-
-  footer { border-top:1px solid var(--line); padding:32px 40px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; color:var(--muted); font-size:15px; }
-  footer a { text-decoration:none; margin-left:24px; } footer a:hover { color:var(--fg); }
-
-  @media (max-width:640px) {
-    header { padding:20px 24px; flex-direction:column; gap:16px; }
-    nav a { margin:0 10px; }
-    section { padding:64px 0; } .hero { padding:56px 0 64px; }
-    .facts { grid-template-columns:1fr; margin-top:48px; }
-    footer { padding:24px; } footer a { margin:0 16px 0 0; }
-  }
-</style>
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Meta4","alternateName":"Metafour Agency","url":"https://www.metafouragency.com","email":"info@metafour.agency","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"},"areaServed":"Ontario, Canada"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Meta4","alternateName":"Metafour","url":"https://www.metafouragency.com/","logo":"https://www.metafouragency.com/icon-512.png","email":"info@metafour.agency","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"},"areaServed":{"@type":"AdministrativeArea","name":"Ontario"},"knowsAbout":["Data management","Data governance","Data quality","DAMA-DMBOK","AI readiness","Digital transformation","Legal e-discovery"]}
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header>
-  <a href="#top" aria-label="Meta4 home"><img src="logo.svg" alt="Meta4"></a>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Meta4 home"><img src="logo.svg" alt="Meta4" width="53" height="40"></a>
   <nav aria-label="Main">
-    <a href="#services">Services</a><a href="#sectors">Sectors</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="services.html">Services</a>
+    <a href="sectors.html">Sectors</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
   </nav>
 </header>
 
 <main id="main">
-  <section class="hero" id="top">
+  <section class="hero">
     <div class="wrap">
       <p class="eyebrow">Toronto, Ontario · Independent consulting</p>
-      <h1>Govern your data. Get ready for AI.</h1>
+      <h1>Govern your data.<br>Get ready for AI.</h1>
       <p class="lead">Meta4 is a Toronto-based consulting firm that helps organizations improve data quality, define who is accountable for data, and modernize the processes that depend on it. We help leaders assess what they have, decide what to fix first, and build a roadmap their teams can deliver.</p>
-      <a class="btn" href="#contact">Book an introductory call</a>
+      <div class="actions">
+        <a class="btn" href="contact.html">Book an introductory call</a>
+        <a class="btn secondary" href="services.html">Our services</a>
+      </div>
       <div class="facts">
         <div><b>Ontario-based</b><span>Toronto, Ontario</span></div>
         <div><b>Vendor-neutral</b><span>We don't sell or resell technology</span></div>
-        <div><b>DAMA-DMBOK</b><span>Assessments grounded in the standard</span></div>
+        <div><b>DAMA-DMBOK</b><span>Assessments aligned to the data management body of knowledge</span></div>
       </div>
     </div>
   </section>
 
-  <section id="services">
+  <section aria-labelledby="services-h">
     <div class="wrap">
-      <h2>Services</h2>
-      <p class="intro">Seven consulting services, each ending in deliverables your team can act on.</p>
+      <div class="section-head">
+        <h2 id="services-h">Services</h2>
+        <p>Seven consulting services, each ending in deliverables your team can act on.</p>
+      </div>
       <div class="list">
-        <div>
-          <h3>Data Management</h3>
-          <p>Make business data easier to find, use, and maintain across systems. We help teams map where critical data lives, how it moves, and who maintains it. Engagements can cover data architecture, metadata, master and reference data, integration, and lifecycle management.</p>
-          <p class="deliv"><b>Deliverables:</b> current-state map · target architecture · implementation roadmap</p>
-        </div>
-        <div>
-          <h3>Data Governance</h3>
-          <p>Define who owns critical data, who can access it, and who makes decisions when requirements conflict. We help establish stewardship roles, decision rights, policies, and governance routines. For data sovereignty, we help teams map where data is stored and processed, who can access or administer it, and what controls are needed for cross-border transfers and third-party access.</p>
-          <p class="deliv"><b>Deliverables:</b> stewardship roles and decision rights · governance policies · data sovereignty map and controls</p>
-        </div>
-        <div>
-          <h3>Legal E-Discovery</h3>
-          <p>Help legal, compliance, and IT teams identify where potentially relevant records reside and coordinate how they are preserved, collected, and prepared for review. Working alongside legal counsel, we help map sources such as email, shared drives, and collaboration platforms, document handling procedures, and define responsibilities across teams and service providers.</p>
-          <p class="deliv"><b>Deliverables:</b> data source map · documented handling procedures · responsibility matrix</p>
-        </div>
-        <div>
-          <h3>Data Quality</h3>
-          <p>Find and fix the data problems that cause reporting errors, reconciliation work, and operational delays. We profile critical datasets, define quality rules, trace recurring issues to their source, and set up monitoring.</p>
-          <p class="deliv"><b>Deliverables:</b> prioritized remediation plan with named owners · measurable quality thresholds · monitoring</p>
-        </div>
-        <div>
-          <h3>DMBOK Audit and Assessment</h3>
-          <p>Assess your data management practices against the DAMA Data Management Body of Knowledge. We review documentation, interview stakeholders, and examine how practices work day to day.</p>
-          <p class="deliv"><b>Deliverables:</b> maturity baseline · evidence-backed gap analysis · roadmap sequenced by impact and effort</p>
-        </div>
-        <div>
-          <h3>AI Readiness Assessment</h3>
-          <p>Determine which AI use cases are worth pursuing and what needs to be in place before a pilot. We assess data access and quality, privacy and security requirements, governance, and team capacity.</p>
-          <p class="deliv"><b>Deliverables:</b> use-case shortlist · readiness assessment per use case · pilot plan with success criteria and approval checkpoints</p>
-        </div>
-        <div>
-          <h3>Digital Transformation</h3>
-          <p>Modernize workflows that rely on manual handoffs, disconnected systems, and repeated reconciliation. We map current processes, define how they should work, and help prioritize changes to systems, data, and team responsibilities. Engagements can include requirements definition, implementation planning, change management, and progress measurement.</p>
-          <p class="deliv"><b>Deliverables:</b> current and future process maps · requirements · implementation plan and progress measures</p>
-        </div>
+        <a class="row" href="services.html#data-management"><span class="num">01</span><span><h3>Data Management</h3><p>Make business data easier to find, use, and maintain across systems.</p></span></a>
+        <a class="row" href="services.html#data-governance"><span class="num">02</span><span><h3>Data Governance</h3><p>Define who owns critical data, who can access it, and who decides when requirements conflict.</p></span></a>
+        <a class="row" href="services.html#e-discovery"><span class="num">03</span><span><h3>Legal E-Discovery</h3><p>Identify where relevant records reside and coordinate how they are preserved, collected, and prepared for review.</p></span></a>
+        <a class="row" href="services.html#data-quality"><span class="num">04</span><span><h3>Data Quality</h3><p>Find and fix the data problems behind reporting errors, reconciliation work, and operational delays.</p></span></a>
+        <a class="row" href="services.html#dmbok"><span class="num">05</span><span><h3>DMBOK Audit and Assessment</h3><p>Assess your data management practices against the DAMA Data Management Body of Knowledge.</p></span></a>
+        <a class="row" href="services.html#ai-readiness"><span class="num">06</span><span><h3>AI Readiness Assessment</h3><p>Determine which AI use cases are worth pursuing and what must be in place before a pilot.</p></span></a>
+        <a class="row" href="services.html#digital-transformation"><span class="num">07</span><span><h3>Digital Transformation</h3><p>Modernize workflows that rely on manual handoffs, disconnected systems, and repeated reconciliation.</p></span></a>
       </div>
     </div>
   </section>
 
-  <section class="dark" id="adoption">
+  <section class="dark" aria-labelledby="independent-h">
     <div class="wrap">
-      <h2>Digital adoption plans for Ontario SMEs</h2>
-      <p class="intro">For small and medium-sized businesses choosing new technology — ERP, CRM, data platforms, or AI tools — we produce an independent digital adoption plan. Each plan covers:</p>
-      <ol>
-        <li>Business and technology current state, including a SWOT analysis and a review of existing systems, security, and privacy practices</li>
-        <li>At least three technology options, compared against your business goals</li>
-        <li>System selection: functional requirements and a fit analysis of up to three vendors</li>
-        <li>An implementation roadmap with timelines, dependencies, and costs</li>
-        <li>The skills, capacity, and change management needed to implement</li>
-        <li>Expected return on investment</li>
+      <h2 id="independent-h">Independent advice for Ontario businesses</h2>
+      <p class="lead">Meta4 is not a technology vendor. We don't resell software or take commissions or referral fees, so our recommendations follow your requirements, not a vendor relationship.</p>
+      <ol class="steps">
+        <li>Assess what you have: data, systems, processes, and the people responsible for them</li>
+        <li>Decide what to fix first, weighing business impact against effort and cost</li>
+        <li>Build a roadmap your team can deliver, with owners and measures of progress</li>
       </ol>
-      <h3>Independent by design</h3>
-      <p>Meta4 is not a technology vendor. We don't resell software or accept commissions or referral fees, and we disclose any potential conflict of interest before an engagement begins. Our recommendations are based on your requirements, not on any vendor relationship.</p>
+      <a class="link" href="services.html#digital-adoption" style="color:#fff">Digital adoption plans for SMEs</a>
     </div>
   </section>
 
-  <section id="sectors">
+  <section aria-labelledby="sectors-h">
     <div class="wrap">
-      <h2>Sectors</h2>
-      <p class="intro">Where we help.</p>
-      <div class="list">
-        <div><h3>Banking and financial services</h3><p>Strengthen data ownership, lineage, and quality for risk, compliance, and reporting.</p></div>
-        <div><h3>Retail</h3><p>Improve the reliability of product, customer, inventory, and sales data across stores and digital channels.</p></div>
-        <div><h3>Construction</h3><p>Connect project, procurement, contract, and cost data to improve visibility across projects and contractors.</p></div>
-        <div><h3>Manufacturing</h3><p>Standardize product, supplier, inventory, and production data across plants and business systems.</p></div>
-        <div><h3>Government and public sector</h3><p>Clarify data stewardship, retention, access, and sovereignty requirements while supporting service modernization.</p></div>
+      <div class="section-head">
+        <h2 id="sectors-h">Sectors</h2>
+        <p>Where Meta4 can help.</p>
       </div>
+      <div class="grid-2">
+        <div><h3>Banking and financial services</h3><p>Data ownership, lineage, and quality for risk, compliance, and reporting.</p></div>
+        <div><h3>Retail</h3><p>Reliable product, customer, inventory, and sales data across channels.</p></div>
+        <div><h3>Construction</h3><p>Connected project, procurement, contract, and cost data.</p></div>
+        <div><h3>Manufacturing</h3><p>Standard product, supplier, inventory, and production data across plants.</p></div>
+        <div><h3>Government and public sector</h3><p>Stewardship, retention, access, and data sovereignty.</p></div>
+      </div>
+      <a class="link" href="sectors.html">All sectors</a>
     </div>
   </section>
 
-  <section id="about" class="about" style="background:var(--soft)">
+  <section class="cta" aria-labelledby="cta-h">
     <div class="wrap">
-      <h2>About Meta4</h2>
-      <p style="margin-top:24px">Meta4 is a Toronto-based consulting firm focused on data management, governance, AI readiness, and digital transformation. We work with organizations whose decisions depend on information spread across departments, systems, and external providers. A bank may need to trace the figures in a report to their source. A manufacturer may need consistent product and supplier records across plants. A public agency may need to establish where sensitive data is processed and who has access to it. Each situation calls for a clear understanding of the data, the decisions it supports, and the people responsible for it.</p>
-      <h3>Mission</h3>
-      <p>To help organizations make their data reliable, accountable, and usable. We start with the business problem and examine how people, processes, and technology contribute to it. We use what we find to help leaders set priorities, assign ownership, and decide how to measure progress. When AI is part of the plan, we assess the data and controls required for specific use cases so teams can make informed decisions about what to pilot and when.</p>
-      <h3>Values</h3>
-      <p>Clarity, accountability, and respect for the information people entrust to an organization. We explain our findings in plain language, make trade-offs visible, and give teams a plan they can own. We account for privacy, security, and data sovereignty from the start, including where information is held, who can access it, and which rules apply.</p>
-      <h3>Vision</h3>
-      <p>Organizations that manage data with the same discipline they bring to finance and operations. That means leaders can rely on the information behind a decision, teams can resolve issues at the source, and new technology can be introduced with clear responsibilities and measurable goals.</p>
-    </div>
-  </section>
-
-  <section id="technology">
-    <div class="wrap">
-      <h2>Technology ecosystems</h2>
-      <p class="intro" style="margin-bottom:0">Platforms we work across. Listed for familiarity, not as partnerships.</p>
-      <div class="tech"><span>Microsoft</span><span>Oracle</span><span>QuickBooks</span><span>Zoho</span><span>SAP</span><span>OpenAI</span></div>
-    </div>
-  </section>
-
-  <section id="contact" style="border-top:1px solid var(--line)">
-    <div class="wrap">
-      <h2>What are you trying to improve?</h2>
-      <p class="intro" style="margin-bottom:0">Tell us where you're seeing friction, what decision you need to make, or what initiative you're planning. We'll use an introductory call to understand the situation and discuss where Meta4 can help.</p>
-      <!-- shortcut: mailto form opens the visitor's mail app; point action at a form service (e.g. Formspree) to receive submissions directly -->
-      <form action="mailto:info@metafour.agency?subject=Introductory%20call%20request" method="post" enctype="text/plain">
-        <label>Name<input name="name" autocomplete="name" required></label>
-        <label>Work email<input name="email" type="email" autocomplete="email" required></label>
-        <label>Organization<input name="organization" autocomplete="organization"></label>
-        <label>What would you like to improve?<textarea name="message" rows="5" required></textarea></label>
-        <button class="btn" type="submit">Book an introductory call</button>
-      </form>
-      <p><a href="mailto:info@metafour.agency">info@metafour.agency</a><br><span style="color:var(--muted)">Toronto, Ontario</span></p>
+      <h2 id="cta-h">What are you trying to improve?</h2>
+      <a class="btn" href="contact.html">Book an introductory call</a>
     </div>
   </section>
 </main>
 
-<footer>
-  <span>© 2026 Meta4 · Toronto, Ontario</span>
-  <span><a href="#services">Services</a><a href="#sectors">Sectors</a><a href="#about">About</a><a href="#contact">Contact</a></span>
+<footer class="site-footer">
+  <div class="cols">
+    <div class="brand"><img src="logo.svg" alt="" width="37" height="28"><p class="muted">Independent data and digital consulting.<br>Toronto, Ontario</p></div>
+    <nav aria-label="Footer">
+      <a href="services.html">Services</a>
+      <a href="sectors.html">Sectors</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+  <div class="legal"><span>© 2026 Meta4. All rights reserved.</span><a href="mailto:info@metafour.agency">info@metafour.agency</a></div>
 </footer>
 </body>
 </html>

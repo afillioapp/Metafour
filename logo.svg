@@ -1,4 +1,1 @@
-<!-- shortcut: approximate redraw of the M4 mark from a screenshot; replace with the original logo file -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 74" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="square">
-  <path d="M4 10v52M15 2v70M15 4l22 34 24-36L42 50h54M63 12v60M72 34v38"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 75 470 355" fill="none" stroke="#111" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><title>Meta4</title><path d="M45 150v230M97 410V97l128 118L362 97M410 382V135L240 280h225M362 410V218"/></svg>
