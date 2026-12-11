@@ -21,8 +21,8 @@ if (gl) {
       float near = exp(-pow(distance(c, mouse) / 140.0, 2.0));
       float radius = 0.6 + 1.2 * wave + 1.8 * near;
       float dot = 1.0 - smoothstep(radius - 0.6, radius + 0.6, distance(p, c));
-      float a = dot * smoothstep(0.45, 0.95, gl_FragCoord.x / res.x) * smoothstep(0.25, 0.55, gl_FragCoord.y / res.y) * 0.28;
-      gl_FragColor = vec4(vec3(0.055) * a, a);
+      float a = dot * smoothstep(0.45, 0.95, gl_FragCoord.x / res.x) * smoothstep(0.25, 0.55, gl_FragCoord.y / res.y) * 0.55;
+      gl_FragColor = vec4(vec3(0.478, 0.804, 0.780) * a, a); // #7acdc7, premultiplied
     }`;
   const vert = 'attribute vec2 pos; void main() { gl_Position = vec4(pos, 0.0, 1.0); }';
 

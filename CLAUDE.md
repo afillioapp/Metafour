@@ -28,7 +28,6 @@ Source: OCI "DAC and DMAP Requirements", April 2026.
 | form.js | Turns the contact form into a pre-filled email (no server) |
 | site.js | Lenis smooth scroll (all pages) + WebGL dot field behind the home hero; both off with reduced motion |
 | vendor/lenis.min.js | Lenis 1.3.30 (MIT), self-hosted |
-| fonts/ | Inter, self-hosted |
 
 Header and footer markup is repeated in every page: change all pages together.
 Navigation: Home · Services · Sectors · About · Contact. The current page link gets `aria-current="page"` (other links grey; current link black and bold, no background).
@@ -37,7 +36,10 @@ Copy source: `../Content/M4 new website content.pdf`. Keep wording from it; edit
 
 ## Design
 
-Matches the original metafouragency.com theme; the measured spec is `../metafouragency-design-audit.md`. Tokens: Inter (self-hosted, `fonts/`), text #0e0e0e, buttons #0d0d0d, soft #f5f5f5, footer grey #969696; headings weight 500 (h1 48px, h2 34px, h3 24px, dark-section h2 48px), body 17px/1.6; 1200px container; square buttons `15px 40px` with a 6px dot 20px after the label; 2-column service items with a 70px rule on hover; #f5f5f5 CTA band; dark #0e0e0e footer with column headings. Sections fade in on scroll (CSS only, off with reduced motion). Home hero: monochrome WebGL dot field on the right, plus the original's grey circle, round portrait and 70px rule.
+Owner's design rules (2026-12-10):
+- Colours: only white #fff, black #000, #7acdc7 (teal) and #f7f8f4 (off-white), in an 80/15/5 split: white + #f7f8f4 about 80% (page and band backgrounds), black about 15% (text, buttons, one dark section, footer), teal about 5% (accents only). Teal is 1.8:1 on white: use it for decoration on light backgrounds (button dots, hero circle and dot field, hover rules, link underlines, selection) and as text only on black. Secondary text is black at 64% opacity.
+- Fonts: Gill Sans Light (300) for body text, Gill Sans Medium (500) for headings, nav, buttons and labels. System font, not hosted (commercial licence); stack `"Gill Sans Nova", "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif`. Apple's Gill Sans has no Medium, so Macs/iPhones show Regular for 500.
+Layout (from the original metafouragency.com; measured spec in `../metafouragency-design-audit.md`): 1200px container; h1 48px, h2 34px, h3 24px, dark-section h2 48px, body 18px/1.6; square buttons `15px 40px` with a 6px dot 20px after the label; 2-column service items with a 70px rule on hover; #f7f8f4 CTA band; black footer with column headings. Sections fade in on scroll (CSS only, off with reduced motion). Home hero: teal WebGL dot field on the right, plus a teal circle, round portrait and 70px rule.
 Deliberately not copied from the original (broken or against the rules below): strike-through nav indicator (owner asked for bold instead), missing focus states, placeholder-only form labels, missing h1, stock photo, platform logos, demo/Dubai/phone content.
 
 ## Publication restrictions (must follow)
