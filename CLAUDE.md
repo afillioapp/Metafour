@@ -34,7 +34,8 @@ Copy source: `../Content/M4 new website content.pdf`. Keep wording from it; edit
 
 ## Design
 
-Minimal, like ollama.com: white, one narrow centred column, generous spacing, grey secondary text, system/Inter font. From the old metafouragency.com keep: the M4 logo, square black buttons with a dot, one dark section per page at most. No stock photos, no carousels, no animation beyond hover.
+Matches the original metafouragency.com theme; the measured spec is `../metafouragency-design-audit.md`. Tokens: Inter (self-hosted, `fonts/`), text #0e0e0e, buttons #0d0d0d, soft #f5f5f5, footer grey #969696; headings weight 500 (h1 48px, h2 34px, h3 24px, dark-section h2 48px), body 17px/1.6; 1200px container; square buttons `15px 40px` with a 6px dot 20px after the label; 2-column service items with a 70px rule on hover; #f5f5f5 CTA band; dark #0e0e0e footer with column headings. Sections fade in on scroll (CSS only, off with reduced motion).
+Deliberately not copied from the original (broken or against the rules below): strike-through nav indicator (owner asked for bold instead), missing focus states, placeholder-only form labels, missing h1, stock photo, platform logos, demo/Dubai/phone content.
 
 ## Publication restrictions (must follow)
 

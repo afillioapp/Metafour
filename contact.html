@@ -40,12 +40,13 @@
     </div>
   </div>
 
-  <div class="wrap" style="padding-bottom:96px">
+  <div class="wrap" style="padding-bottom:130px">
     <div class="contact-grid">
       <form id="contact-form" data-to="info@metafouragency.com" action="mailto:info@metafouragency.com?subject=Introductory%20call%20request" method="post" enctype="text/plain">
+        <div class="row-2">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Work email<input name="email" type="email" autocomplete="email" required></label>
-        <label>Organization <small>(optional)</small><input name="organization" autocomplete="organization"></label>
+        <label><span>Organization <small>(optional)</small></span><input name="organization" autocomplete="organization"></label>
         <label>Topic
           <select name="topic">
             <option>Not sure yet</option>
@@ -59,6 +60,7 @@
             <option>Digital adoption plan (SME)</option>
           </select>
         </label>
+        </div>
         <label>What would you like to improve?<textarea name="message" rows="6" required></textarea></label>
         <p class="form-note">We use these details only to respond to your inquiry. See our <a href="privacy.html">privacy notice</a>.</p>
         <button class="btn" type="submit">Book an introductory call</button>
@@ -74,17 +76,15 @@
 </main>
 
 <footer class="site-footer">
-  <div class="cols">
-    <div class="brand"><img src="logo.svg" alt="" width="37" height="28"><p class="muted">Independent data and digital consulting.<br>Toronto, Ontario</p></div>
-    <nav aria-label="Footer">
-      <a href="services.html">Services</a>
-      <a href="sectors.html">Sectors</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+  <div class="wrap">
+    <div class="cols">
+      <div><h2>Contact</h2><ul><li><a href="mailto:info@metafouragency.com">info@metafouragency.com</a></li><li><a href="contact.html">Contact form</a></li></ul></div>
+      <div><h2>Pages</h2><ul><li><a href="services.html">Services</a></li><li><a href="sectors.html">Sectors</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h2>Location</h2><ul><li>Toronto, Ontario</li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="privacy.html">Privacy</a></li></ul></div>
+    </div>
+    <p class="legal">© 2026 Meta4. All rights reserved.</p>
   </div>
-  <div class="legal"><span>© 2026 Meta4. All rights reserved.</span><a href="mailto:info@metafouragency.com">info@metafouragency.com</a></div>
 </footer>
 </body>
 </html>
