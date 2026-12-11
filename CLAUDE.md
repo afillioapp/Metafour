@@ -26,7 +26,8 @@ Source: OCI "DAC and DMAP Requirements", April 2026.
 | 404.html | Not found |
 | styles.css | All styling |
 | form.js | Turns the contact form into a pre-filled email (no server) |
-| site.js | Lenis smooth scroll (all pages) + WebGL dot field behind the home hero; both off with reduced motion |
+| site.js | Lenis smooth scroll + scroll reveals (all pages); off with reduced motion |
+| gl.js | WebGL background (fixed #gl canvas on every page) |
 | vendor/lenis.min.js | Lenis 1.3.30 (MIT), self-hosted |
 | fonts/ | Inter, self-hosted |
 
@@ -37,8 +38,11 @@ Copy source: `../Content/M4 new website content.pdf`. Keep wording from it; edit
 
 ## Design
 
-Matches the original metafouragency.com theme; the measured spec is `../metafouragency-design-audit.md`. Tokens: Inter (self-hosted, `fonts/`), text #0e0e0e, buttons #0d0d0d, soft #f5f5f5, footer grey #969696; headings weight 500 (h1 48px, h2 34px, h3 24px, dark-section h2 48px), body 17px/1.6; 1200px container; square buttons `15px 40px` with a 6px dot 20px after the label; 2-column service items with a 70px rule on hover; #f5f5f5 CTA band; dark #0e0e0e footer with column headings. Sections fade in on scroll (CSS only, off with reduced motion). Home hero: monochrome WebGL dot field on the right, plus the original's grey circle, round portrait and 70px rule.
-Deliberately not copied from the original (broken or against the rules below): strike-through nav indicator (owner asked for bold instead), missing focus states, placeholder-only form labels, missing h1, stock photo, platform logos, demo/Dubai/phone content.
+Dark, precise, WebGL-backed (direction from the ui-ux-pro-max skill: trust/authority, accessible, no AI purple/pink gradients). The old metafouragency.com look is retired; `../metafouragency-design-audit.md` is history only.
+- Tokens (styles.css `:root`): bg #020617, text #f1f5f9, secondary #cbd5e1 / #94a3b8, accent #38bdf8 (CTA, eyebrows, numbers), borders slate at 16–32% alpha. Inter (self-hosted) for text; system monospace for eyebrows/labels/numbers.
+- Pill buttons with an arrow; sticky blurred header; full-height hero; ruled two-column service rows; numbered step cards; glowing CTA card.
+- Motion: `gl.js` paints a fixed full-page WebGL "data terrain" (points) that reacts to scroll, scroll speed and pointer; `site.js` runs Lenis smooth scroll and staggered reveals. All motion stops under prefers-reduced-motion; without WebGL the page gets `html.no-gl` and a static glow.
+- Text must stay readable over the canvas: keep the terrain dim, keep 4.5:1 contrast against #020617.
 
 ## Publication restrictions (must follow)
 
@@ -55,5 +59,3 @@ Deliberately not copied from the original (broken or against the rules below): s
 - Decide whether a booking link (e.g. Calendly) should replace the form.
 - Fill the Team placeholders on about.html (#team) with real bios and credentials (OCI values degrees, MBA/CPA, SME digital-adoption experience).
 - Choose hosting and point the domain.
-- Hero portrait (index.html, `.portrait`): currently the M4 logo as a placeholder. Replace with a real photo of the owner; never a stock photo.
-- Social icons from the original hero: add only when real profile URLs are supplied.

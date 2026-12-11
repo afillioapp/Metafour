@@ -12,12 +12,13 @@
 <meta property="og:description" content="Seven consulting services, each ending in deliverables your team can act on.">
 <meta property="og:url" content="https://www.metafouragency.com/services.html">
 <meta property="og:image" content="https://www.metafouragency.com/icon-512.png">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#020617">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-512.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<canvas id="gl" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="logo" href="index.html" aria-label="Meta4 home"><img src="logo.svg" alt="Meta4" width="53" height="40"></a>
@@ -102,7 +103,7 @@
   </div>
 
   <section class="dark" id="digital-adoption" aria-labelledby="adoption-h">
-    <div class="wrap fade">
+    <div class="wrap">
       <p class="eyebrow">For Ontario SMEs</p>
       <h2 id="adoption-h">Digital adoption plans</h2>
       <p class="lead">For small and medium-sized businesses choosing new technology, such as ERP, CRM, data platforms, or AI tools, we produce an independent digital adoption plan. Each plan covers:</p>
@@ -140,5 +141,6 @@
 </footer>
 <script src="vendor/lenis.min.js" defer></script>
 <script src="site.js" defer></script>
+<script src="gl.js" defer></script>
 </body>
 </html>
