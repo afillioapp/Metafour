@@ -26,6 +26,9 @@ Source: OCI "DAC and DMAP Requirements", April 2026.
 | 404.html | Not found |
 | styles.css | All styling |
 | form.js | Turns the contact form into a pre-filled email (no server) |
+| site.js | Lenis smooth scroll (all pages) + WebGL dot field behind the home hero; both off with reduced motion |
+| vendor/lenis.min.js | Lenis 1.3.30 (MIT), self-hosted |
+| fonts/ | Inter, self-hosted |
 
 Header and footer markup is repeated in every page: change all pages together.
 Navigation: Home · Services · Sectors · About · Contact. The current page link gets `aria-current="page"` (other links grey; current link black and bold, no background).
@@ -34,7 +37,7 @@ Copy source: `../Content/M4 new website content.pdf`. Keep wording from it; edit
 
 ## Design
 
-Matches the original metafouragency.com theme; the measured spec is `../metafouragency-design-audit.md`. Tokens: Inter (self-hosted, `fonts/`), text #0e0e0e, buttons #0d0d0d, soft #f5f5f5, footer grey #969696; headings weight 500 (h1 48px, h2 34px, h3 24px, dark-section h2 48px), body 17px/1.6; 1200px container; square buttons `15px 40px` with a 6px dot 20px after the label; 2-column service items with a 70px rule on hover; #f5f5f5 CTA band; dark #0e0e0e footer with column headings. Sections fade in on scroll (CSS only, off with reduced motion).
+Matches the original metafouragency.com theme; the measured spec is `../metafouragency-design-audit.md`. Tokens: Inter (self-hosted, `fonts/`), text #0e0e0e, buttons #0d0d0d, soft #f5f5f5, footer grey #969696; headings weight 500 (h1 48px, h2 34px, h3 24px, dark-section h2 48px), body 17px/1.6; 1200px container; square buttons `15px 40px` with a 6px dot 20px after the label; 2-column service items with a 70px rule on hover; #f5f5f5 CTA band; dark #0e0e0e footer with column headings. Sections fade in on scroll (CSS only, off with reduced motion). Home hero: monochrome WebGL dot field on the right, plus the original's grey circle, round portrait and 70px rule.
 Deliberately not copied from the original (broken or against the rules below): strike-through nav indicator (owner asked for bold instead), missing focus states, placeholder-only form labels, missing h1, stock photo, platform logos, demo/Dubai/phone content.
 
 ## Publication restrictions (must follow)
@@ -52,3 +55,5 @@ Deliberately not copied from the original (broken or against the rules below): s
 - Decide whether a booking link (e.g. Calendly) should replace the form.
 - Fill the Team placeholders on about.html (#team) with real bios and credentials (OCI values degrees, MBA/CPA, SME digital-adoption experience).
 - Choose hosting and point the domain.
+- Hero portrait (index.html, `.portrait`): currently the M4 logo as a placeholder. Replace with a real photo of the owner; never a stock photo.
+- Social icons from the original hero: add only when real profile URLs are supplied.

@@ -35,13 +35,24 @@
 
 <main id="main">
   <section class="hero">
+    <canvas class="hero-gl" aria-hidden="true"></canvas>
     <div class="wrap">
+      <div class="hero-grid">
+      <div>
       <p class="eyebrow">Toronto, Ontario · Independent consulting</p>
       <h1>Govern your data.<br>Get ready for AI.</h1>
       <p class="lead">Meta4 is a Toronto-based consulting firm that helps organizations improve data quality, define who is accountable for data, and modernize the processes that depend on it. We help leaders assess what they have, decide what to fix first, and build a roadmap their teams can deliver.</p>
       <div class="actions">
         <a class="btn" href="contact.html">Book an introductory call</a>
         <a class="btn secondary" href="services.html">Our services</a>
+      </div>
+      </div>
+      <!-- PLACEHOLDER portrait: replace the logo with a real photo of the owner, e.g. <img src="portrait.jpg" alt="[Full name], [Title]">, and remove aria-hidden. Never a stock photo (see CLAUDE.md). -->
+      <div class="hero-visual" aria-hidden="true">
+        <span class="hero-shape"></span>
+        <div class="portrait"><img src="logo.svg" alt="" width="70" height="53"></div>
+        <span class="hero-rule"></span>
+      </div>
       </div>
       <hr class="divider">
       <div class="facts">
@@ -119,5 +130,7 @@
     <p class="legal">© 2026 Meta4. All rights reserved.</p>
   </div>
 </footer>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="site.js" defer></script>
 </body>
 </html>
