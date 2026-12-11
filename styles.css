@@ -273,3 +273,95 @@ html.lenis, html.lenis body { height: auto; }
 }
 .hero .btn.secondary { background: var(--white); }
 .promo .btn { background: var(--black); color: var(--white); }
+
+/* Photos (Unsplash, credits in each page's HTML comment). Greyscale keeps the palette at white/black/teal;
+   hover adds a teal duotone. Motion is off with reduced motion. */
+.ph { position: relative; overflow: hidden; background: var(--black); }
+.ph img { display: block; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05); transition: scale 600ms ease; }
+.ph::after { content: ""; position: absolute; inset: 0; background: var(--teal); mix-blend-mode: multiply; opacity: 0; transition: opacity 400ms ease; pointer-events: none; }
+.sector:hover .ph::after, .row:hover .ph::after { opacity: .7; }
+.sector:hover .ph img, .row:hover .ph img { scale: 1.06; }
+
+/* Home hero: Toronto photo with the teal circle behind it and the round portrait overlapping it */
+.hero-grid { grid-template-columns: 1fr 440px; }
+.hero-visual { width: 440px; height: 500px; }
+.hero-shape { left: 30px; top: -40px; width: 170px; height: 170px; }
+.hero-photo { position: absolute; right: 0; top: 0; width: 360px; height: 440px; overflow: hidden; box-shadow: 0 30px 70px rgba(0, 0, 0, .15); }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05); }
+.hero-visual .portrait { left: 0; top: auto; bottom: 0; width: 170px; height: 170px; box-shadow: 0 20px 50px rgba(0, 0, 0, .12); }
+.hero-visual .hero-rule { left: 185px; top: auto; bottom: 34px; }
+.hero { padding-top: 170px; }
+
+/* Dark section: faint towers photo behind the text */
+.dark-photo { position: relative; }
+.dark-photo::before { content: ""; position: absolute; inset: 0; background: url(img/towers.webp) center / cover; filter: grayscale(1); opacity: .25; }
+.dark-photo > .wrap { position: relative; }
+
+/* Home sectors: 2 large + 3 small photo cards */
+.sectors { display: grid; grid-template-columns: repeat(6, 1fr); gap: 40px 30px; margin-bottom: 50px; }
+.sector { grid-column: span 2; }
+.sector:nth-child(-n+2) { grid-column: span 3; }
+.sector .ph { aspect-ratio: 4 / 3; margin-bottom: 24px; }
+.sector:nth-child(-n+2) .ph { aspect-ratio: 16 / 9; }
+.sector p { margin-top: 8px; color: var(--muted); font-size: 16px; }
+
+/* Sectors page: photo and text side by side, alternating */
+.rows { display: grid; gap: 80px; padding-bottom: 40px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.row:nth-child(even) .ph { order: 2; }
+.row .ph { aspect-ratio: 4 / 3; }
+.row h2 { font-size: 34px; line-height: 1.2; }
+.row p { margin-top: 14px; }
+
+/* About: wide photo band */
+.band { height: 440px; }
+
+/* Moving band of service names */
+.marquee { overflow: hidden; padding: 60px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.marquee-track { display: flex; width: max-content; }
+.marquee span { display: flex; align-items: center; font: var(--medium) 64px/1 var(--font); white-space: nowrap; padding-right: 60px; }
+.marquee span::after { content: ""; width: 14px; height: 14px; margin-left: 60px; border-radius: 50%; background: var(--teal); }
+.marquee span:nth-child(even) { color: transparent; -webkit-text-stroke: 1px var(--black); }
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes zoom-in-view { from { transform: scale(1.18); } }
+@keyframes rise { from { opacity: 0; translate: 0 50px; } }
+@keyframes breathe { to { transform: scale(1.08); } }
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track { animation: marquee 45s linear infinite; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  .hero-photo img { animation: breathe 14s ease-in-out infinite alternate; }
+  @supports (animation-timeline: view()) {
+    .ph img { animation: zoom-in-view linear both; animation-timeline: view(); animation-range: entry 0% cover 55%; }
+    .card, .sector, .fact { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 260px; }
+    .card:nth-child(4n+2), .sector:nth-child(2), .sector:nth-child(4), .fact:nth-child(2) { animation-range: entry 40px entry 300px; }
+    .card:nth-child(4n+3), .sector:nth-child(5), .fact:nth-child(3) { animation-range: entry 80px entry 340px; }
+    .card:nth-child(4n+4) { animation-range: entry 120px entry 380px; }
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-grid { grid-template-columns: 1fr 340px; }
+  .hero-visual { width: 340px; height: 400px; }
+  .hero-photo { width: 280px; height: 340px; }
+  .hero-visual .portrait { width: 130px; height: 130px; }
+  .hero-visual .hero-rule { display: none; }
+  .sectors { grid-template-columns: 1fr 1fr; }
+  .sector, .sector:nth-child(-n+2) { grid-column: auto; }
+  .sector:nth-child(-n+2) .ph { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 767px) {
+  .hero { padding-top: 64px; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-visual { order: 1; width: 100%; max-width: 340px; height: 360px; justify-self: center; }
+  .hero-photo { width: 260px; height: 320px; }
+  .sectors { grid-template-columns: 1fr; }
+  .row { grid-template-columns: 1fr; gap: 24px; }
+  .row:nth-child(even) .ph { order: 0; }
+  .rows { gap: 56px; }
+  .row h2 { font-size: 28px; }
+  .band { height: 240px; }
+  .marquee { padding: 36px 0; }
+  .marquee span { font-size: 36px; padding-right: 32px; }
+  .marquee span::after { margin-left: 32px; width: 10px; height: 10px; }
+}

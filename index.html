@@ -50,6 +50,7 @@
       <!-- PLACEHOLDER portrait: replace the logo with a real photo of the owner, e.g. <img src="portrait.jpg" alt="[Full name], [Title]">, and remove aria-hidden. Never a stock photo (see CLAUDE.md). -->
       <div class="hero-visual" aria-hidden="true">
         <span class="hero-shape"></span>
+        <div class="hero-photo"><img src="img/toronto.webp" alt="" width="900" height="1100" fetchpriority="high"></div>
         <div class="portrait"><img src="logo.svg" alt="" width="70" height="53"></div>
         <span class="hero-rule"></span>
       </div>
@@ -84,7 +85,7 @@
     </div>
   </section>
 
-  <section class="dark" aria-labelledby="independent-h">
+  <section class="dark dark-photo" aria-labelledby="independent-h">
     <div class="wrap">
       <div class="promo"><p>Need an independent view?</p><a class="btn" href="contact.html">Book a call</a></div>
     </div>
@@ -100,18 +101,23 @@
     </div>
   </section>
 
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>Data management</span><span>Data governance</span><span>Data quality</span><span>AI readiness</span><span>Digital transformation</span><span>E-discovery</span>
+    <span>Data management</span><span>Data governance</span><span>Data quality</span><span>AI readiness</span><span>Digital transformation</span><span>E-discovery</span>
+  </div></div>
+
   <section aria-labelledby="sectors-h">
     <div class="wrap fade">
       <div class="section-head">
         <p class="eyebrow">Sectors</p>
         <h2 id="sectors-h">Where we help</h2>
       </div>
-      <div class="svc-grid">
-        <div class="svc"><h3>Financial services</h3><p>Data ownership, lineage, and quality for risk, compliance, and reporting.</p></div>
-        <div class="svc"><h3>Retail</h3><p>Reliable product, customer, inventory, and sales data across channels.</p></div>
-        <div class="svc"><h3>Construction</h3><p>Connected project, procurement, contract, and cost data.</p></div>
-        <div class="svc"><h3>Manufacturing</h3><p>Standard product, supplier, inventory, and production data across plants.</p></div>
-        <div class="svc"><h3>Public sector</h3><p>Stewardship, retention, access, and data sovereignty.</p></div>
+      <div class="sectors">
+        <article class="sector"><div class="ph"><img src="img/finance.webp" alt="" width="800" height="600" loading="lazy"></div><h3>Financial services</h3><p>Data ownership, lineage, and quality for risk, compliance, and reporting.</p></article>
+        <article class="sector"><div class="ph"><img src="img/retail.webp" alt="" width="800" height="600" loading="lazy"></div><h3>Retail</h3><p>Reliable product, customer, inventory, and sales data across channels.</p></article>
+        <article class="sector"><div class="ph"><img src="img/construction.webp" alt="" width="800" height="600" loading="lazy"></div><h3>Construction</h3><p>Connected project, procurement, contract, and cost data.</p></article>
+        <article class="sector"><div class="ph"><img src="img/manufacturing.webp" alt="" width="800" height="600" loading="lazy"></div><h3>Manufacturing</h3><p>Standard product, supplier, inventory, and production data across plants.</p></article>
+        <article class="sector"><div class="ph"><img src="img/public.webp" alt="" width="800" height="600" loading="lazy"></div><h3>Public sector</h3><p>Stewardship, retention, access, and data sovereignty.</p></article>
       </div>
       <a class="link" href="sectors.html">All sectors</a>
     </div>
@@ -123,6 +129,7 @@
       <a class="btn" href="contact.html">Book a call</a>
     </div>
   </section>
+  <!-- Photos: Unsplash License (free, no attribution required). Credits: Layla FT (toronto), Andrew Gook (towers), Julian Gentile (finance), Clark Street Mercantile (retail), Feng Sun (construction), Ant Rozetsky (manufacturing), Filip Mroz (public). -->
 </main>
 
 <footer class="site-footer">
