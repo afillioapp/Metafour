@@ -12,7 +12,7 @@
 <meta property="og:description" content="Independent, Toronto-based consulting for data management, governance, data quality, AI readiness and digital transformation.">
 <meta property="og:url" content="https://www.metafouragency.com/">
 <meta property="og:image" content="https://www.metafouragency.com/icon-512.png">
-<meta name="theme-color" content="#020617">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-512.png">
 <link rel="stylesheet" href="styles.css">
@@ -21,7 +21,6 @@
 </script>
 </head>
 <body>
-<canvas id="gl" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="logo" href="index.html" aria-label="Meta4 home"><img src="logo.svg" alt="Meta4" width="53" height="40"></a>
@@ -36,7 +35,10 @@
 
 <main id="main">
   <section class="hero">
+    <canvas class="hero-gl" aria-hidden="true"></canvas>
     <div class="wrap">
+      <div class="hero-grid">
+      <div>
       <p class="eyebrow">Toronto, Ontario · Independent consulting</p>
       <h1>Govern your data.<br>Get ready for AI.</h1>
       <p class="lead">Meta4 is a Toronto-based consulting firm that helps organizations improve data quality, define who is accountable for data, and modernize the processes that depend on it. We help leaders assess what they have, decide what to fix first, and build a roadmap their teams can deliver.</p>
@@ -44,6 +46,15 @@
         <a class="btn" href="contact.html">Book an introductory call</a>
         <a class="btn secondary" href="services.html">Our services</a>
       </div>
+      </div>
+      <!-- PLACEHOLDER portrait: replace the logo with a real photo of the owner, e.g. <img src="portrait.jpg" alt="[Full name], [Title]">, and remove aria-hidden. Never a stock photo (see CLAUDE.md). -->
+      <div class="hero-visual" aria-hidden="true">
+        <span class="hero-shape"></span>
+        <div class="portrait"><img src="logo.svg" alt="" width="70" height="53"></div>
+        <span class="hero-rule"></span>
+      </div>
+      </div>
+      <hr class="divider">
       <div class="facts">
         <div><b>Ontario-based</b><span>Toronto, Ontario</span></div>
         <div><b>Vendor-neutral</b><span>We don't sell or resell technology</span></div>
@@ -53,7 +64,7 @@
   </section>
 
   <section aria-labelledby="services-h">
-    <div class="wrap">
+    <div class="wrap fade">
       <div class="section-head">
         <p class="eyebrow">Our services</p>
         <h2 id="services-h">Seven consulting services, each ending in deliverables your team can act on.</h2>
@@ -71,7 +82,7 @@
   </section>
 
   <section class="dark" aria-labelledby="independent-h">
-    <div class="wrap">
+    <div class="wrap fade">
       <h2 id="independent-h">Independent advice for Ontario businesses</h2>
       <p class="lead">Meta4 is not a technology vendor. We don't resell software or take commissions or referral fees, so our recommendations follow your requirements, not a vendor relationship.</p>
       <ol class="steps">
@@ -84,7 +95,7 @@
   </section>
 
   <section aria-labelledby="sectors-h">
-    <div class="wrap">
+    <div class="wrap fade">
       <div class="section-head">
         <p class="eyebrow">Sectors</p>
         <h2 id="sectors-h">Where Meta4 can help.</h2>
@@ -121,6 +132,5 @@
 </footer>
 <script src="vendor/lenis.min.js" defer></script>
 <script src="site.js" defer></script>
-<script src="gl.js" defer></script>
 </body>
 </html>
